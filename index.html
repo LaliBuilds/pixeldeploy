@@ -3,13 +3,62 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#090714">
-  <meta name="description" content="PixelDeploy Studio is an independent digital product studio building software, web applications and thoughtful digital solutions.">
-  <meta name="business-profile-verification" content="bHXtTaJnPoC9qGKL8tRZ6yc2sYaPCriHATSe6ZogoYE">
-  <title>PixelDeploy Studio — Thoughtful Technology. Meaningful Solutions.</title>
+  <meta name="theme-color" content="#090b12">
+  <meta name="description" content="PixelDeploy Studio builds thoughtful software, digital products and user-centred digital experiences.">
+  <meta property="og:title" content="PixelDeploy Studio">
+  <meta property="og:description" content="Thoughtful Technology. Meaningful Solutions.">
+  <meta property="og:type" content="website">
+  <title>PixelDeploy Studio | Thoughtful Technology. Meaningful Solutions.</title>
+  <style>
+    :root{color-scheme:dark;--bg:#090b12;--surface:#101521;--surface2:#151d2b;--text:#f4f6fb;--muted:#a3adbf;--line:rgba(255,255,255,.1);--accent:#8bd5ca;--accent2:#a9a0ff;--max:1160px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% 0%,rgba(106,91,190,.18),transparent 36%),radial-gradient(ellipse at 0% 40%,rgba(65,153,148,.1),transparent 32%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(9,11,18,.78);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+    .nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:-.03em}.brand img{width:42px;height:42px;object-fit:contain}.brand span{font-size:17px}.navlinks{display:flex;align-items:center;gap:32px;color:var(--muted);font-size:14px}.navlinks a:hover{color:var(--text)}
+    .button{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 18px;border-radius:999px;background:var(--accent);color:#071310;font-size:14px;font-weight:750;transition:transform .2s,box-shadow .2s}.button:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(139,213,202,.2)}.button.secondary{background:transparent;color:var(--text);border:1px solid var(--line)}
+    .hero{padding:112px 0 106px;display:grid;grid-template-columns:1.12fr .88fr;gap:64px;align-items:center;min-height:650px}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--accent);font-size:12px;font-weight:750;letter-spacing:.16em;text-transform:uppercase}.dot{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 16px var(--accent)}
+    h1{font-size:clamp(48px,6.6vw,82px);line-height:1.02;letter-spacing:-.065em;margin:24px 0 24px;max-width:760px}h1 em{font-style:normal;color:var(--accent)}.lead{max-width:590px;color:var(--muted);font-size:18px;line-height:1.75}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}.hero-note{margin-top:30px;color:#788498;font-size:12px;letter-spacing:.04em}
+    .visual{position:relative;min-height:410px;display:grid;place-items:center}.orbit{position:absolute;width:360px;height:360px;border:1px solid rgba(139,213,202,.2);border-radius:50%;box-shadow:0 0 90px rgba(139,213,202,.08),inset 0 0 70px rgba(139,213,202,.04)}.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(169,160,255,.2);border-radius:50%;inset:35px}.orbit:after{inset:75px;border-color:rgba(139,213,202,.22)}.core{position:relative;width:210px;height:210px;border-radius:42px;background:linear-gradient(145deg,#1d2c3b,#111725 65%);border:1px solid rgba(255,255,255,.17);display:grid;place-items:center;box-shadow:0 30px 100px rgba(0,0,0,.5),0 0 65px rgba(139,213,202,.12);transform:rotate(-8deg)}.core img{width:150px;height:150px;object-fit:contain;transform:rotate(8deg)}.float{position:absolute;padding:12px 16px;border:1px solid var(--line);border-radius:14px;background:rgba(18,25,38,.9);backdrop-filter:blur(12px);font-size:12px;color:#dce5f0;box-shadow:0 14px 40px rgba(0,0,0,.25)}.float.one{top:48px;right:0}.float.two{bottom:56px;left:0}.float b{color:var(--accent);font-size:15px;display:block}
+    section{padding:92px 0}.section-head{max-width:650px;margin-bottom:42px}.kicker{color:var(--accent);font-size:12px;font-weight:750;letter-spacing:.15em;text-transform:uppercase}.section-head h2{font-size:clamp(32px,4vw,48px);letter-spacing:-.05em;line-height:1.12;margin:14px 0}.section-head p{color:var(--muted);font-size:16px;margin:0}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.service{padding:28px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,rgba(21,29,43,.9),rgba(14,19,29,.8));min-height:235px}.service .num{font-size:12px;color:var(--accent);letter-spacing:.12em}.service h3{font-size:21px;letter-spacing:-.03em;margin:25px 0 10px}.service p{color:var(--muted);font-size:14px;margin:0}
+    .statement{padding:46px;border:1px solid rgba(139,213,202,.2);border-radius:24px;background:linear-gradient(120deg,rgba(139,213,202,.09),rgba(169,160,255,.08));display:flex;justify-content:space-between;align-items:center;gap:32px}.statement h2{font-size:clamp(28px,4vw,44px);line-height:1.12;letter-spacing:-.05em;margin:0;max-width:650px}.statement p{color:var(--muted);margin:12px 0 0}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}.about-grid p{color:var(--muted);margin-top:0}.pill-list{display:flex;flex-wrap:wrap;gap:10px}.pill{padding:9px 13px;border:1px solid var(--line);border-radius:999px;color:#c5cfdd;font-size:13px}
+    footer{border-top:1px solid var(--line);padding:30px 0;color:#8290a4;font-size:13px}.foot{display:flex;align-items:center;justify-content:space-between;gap:20px}.footbrand{display:flex;align-items:center;gap:10px;color:var(--text);font-weight:700}.footbrand img{width:28px;height:28px;object-fit:contain}
+    @media(max-width:850px){.hero{grid-template-columns:1fr;gap:30px;padding:82px 0 60px}.visual{min-height:360px}.services{grid-template-columns:1fr 1fr}.about-grid{grid-template-columns:1fr;gap:25px}.statement{align-items:flex-start;flex-direction:column}}
+    @media(max-width:580px){.wrap{width:min(100% - 32px,var(--max))}.nav{height:70px}.navlinks{gap:16px}.navlinks a:not(.button){display:none}.brand span{font-size:15px}.brand img{width:36px;height:36px}.hero{padding-top:68px}h1{font-size:52px}.lead{font-size:16px}.visual{min-height:310px}.orbit{width:270px;height:270px}.core{width:160px;height:160px;border-radius:32px}.core img{width:118px;height:118px}.float.one{top:12px;right:0}.float.two{bottom:18px;left:0}section{padding:68px 0}.services{grid-template-columns:1fr}.service{min-height:0}.statement{padding:28px}.foot{align-items:flex-start;flex-direction:column}}
+    @media(prefers-reduced-motion:no-preference){.core{animation:drift 7s ease-in-out infinite}@keyframes drift{0%,100%{transform:rotate(-8deg) translateY(0)}50%{transform:rotate(-5deg) translateY(-9px)}}}
+  </style>
 </head>
 <body>
-  <h1>PixelDeploy Studio</h1>
-  <p>Thoughtful Technology. Meaningful Solutions.</p>
+  <header><div class="wrap nav">
+    <a class="brand" href="#top" aria-label="PixelDeploy Studio home"><img src="./pixeldeploy_logo.png" alt=""><span>PixelDeploy Studio</span></a>
+    <nav class="navlinks" aria-label="Main navigation"><a href="#services">What we do</a><a href="#about">About</a><a class="button" href="https://www.linkedin.com/company/pixeldeploystudio/" target="_blank" rel="noopener noreferrer">Let’s connect <span aria-hidden="true">↗</span></a></nav>
+  </div></header>
+  <main id="top">
+    <div class="wrap hero">
+      <div><div class="eyebrow"><span class="dot"></span> Independent digital product studio</div>
+        <h1>Thoughtful technology.<br><em>Meaningful solutions.</em></h1>
+        <p class="lead">We design and build digital products, custom software and connected experiences that solve real problems and make everyday work better.</p>
+        <div class="actions"><a class="button" href="#services">Explore what we do <span aria-hidden="true">↓</span></a><a class="button secondary" href="https://www.linkedin.com/company/pixeldeploystudio/" target="_blank" rel="noopener noreferrer">Find us on LinkedIn ↗</a></div>
+        <div class="hero-note">PRODUCT THINKING · DESIGN CRAFT · SOFTWARE ENGINEERING</div>
+      </div>
+      <div class="visual" aria-label="PixelDeploy Studio visual identity"><div class="orbit"></div><div class="core"><img src="./pixeldeploy_logo.png" alt="PixelDeploy Studio logo"></div><div class="float one"><b>01 / THINK</b>Understand the real problem</div><div class="float two"><b>02 / BUILD</b>Make useful things happen</div></div>
+    </div>
+    <section id="services"><div class="wrap">
+      <div class="section-head"><div class="kicker">What we do</div><h2>From the first idea to a product people can use.</h2><p>A considered mix of strategy, design and engineering, shaped around the problem that needs solving.</p></div>
+      <div class="services">
+        <article class="service"><div class="num">01 / DIGITAL PRODUCTS</div><h3>Product design & UX/UI</h3><p>Clear product direction, intuitive user journeys and thoughtful interfaces that turn complex ideas into useful experiences.</p></article>
+        <article class="service"><div class="num">02 / SOFTWARE</div><h3>Custom software & apps</h3><p>Purpose-built web applications and digital tools designed around real workflows, business needs and people.</p></article>
+        <article class="service"><div class="num">03 / DIGITAL SYSTEMS</div><h3>Connected solutions</h3><p>Practical systems and integrations that bring information, processes and everyday operations together.</p></article>
+      </div>
+    </div></section>
+    <section id="about"><div class="wrap about-grid">
+      <div class="section-head"><div class="kicker">The studio</div><h2>Technology should make things better, not more complicated.</h2></div>
+      <div><p>PixelDeploy Studio is an independent digital product studio focused on building software, SaaS products and thoughtful digital solutions. We bring product thinking, design and development together to create work that is useful, considered and made to last.</p><p>Whether shaping a new product or improving an existing process, the focus stays the same: understand the need, make the experience clear and build with purpose.</p><div class="pill-list"><span class="pill">SaaS products</span><span class="pill">Product design</span><span class="pill">UX/UI</span><span class="pill">Web applications</span><span class="pill">Custom software</span><span class="pill">Digital operations</span></div></div>
+    </div></section>
+    <section><div class="wrap"><div class="statement"><div><h2>Have a problem worth solving?</h2><p>Let’s turn a thoughtful idea into a meaningful digital solution.</p></div><a class="button" href="https://www.linkedin.com/company/pixeldeploystudio/" target="_blank" rel="noopener noreferrer">Start a conversation ↗</a></div></div></section>
+  </main>
+  <footer><div class="wrap foot"><a class="footbrand" href="#top"><img src="./pixeldeploy_logo.png" alt="">PixelDeploy Studio</a><span>© <span id="year">2026</span> PixelDeploy Studio. Thoughtfully built.</span><a href="https://www.linkedin.com/company/pixeldeploystudio/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
